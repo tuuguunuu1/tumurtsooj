@@ -1,0 +1,8 @@
+.color{
+    color: rgba(245, 5, 5, 0);
+}
+.box{
+    background-color: blue;
+    width: 200px;
+    height: 200px;
+}
